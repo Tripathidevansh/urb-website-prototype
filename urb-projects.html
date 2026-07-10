@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+<head>
+<script>
+  if (localStorage.getItem("urb_theme") === "light") {
+    document.documentElement.classList.remove("dark");
+    document.documentElement.classList.add("light");
+  }
+</script>
+
+
+
+
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Crane Installation Projects | URB Engineering Portfolio</title>
+<meta content="500+ crane installations across India. EOT cranes, gantry cranes, hoists for L&amp;T, RVNL, Tata Projects and more." name="description"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0&amp;display=swap" rel="stylesheet"/>
+<script>
+tailwind.config={darkMode:'class',theme:{extend:{colors:{'electric-orange':'#FF5C00','deep-charcoal':'#0A0A0A','surface':'#131313','surface-low':'#1A1A1A','on-surface':'#E5E2E1','on-surface-dim':'#9A9693'},fontFamily:{sans:['Manrope','sans-serif'],mono:['JetBrains Mono','monospace']}}}}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;background:#0A0A0A;color:#E5E2E1;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.blueprint-grid{background-image:radial-gradient(circle,rgba(255,92,0,0.18) 1px,transparent 1px);background-size:32px 32px}
+.blueprint-grid-subtle{background-image:radial-gradient(circle,rgba(255,255,255,0.04) 1px,transparent 1px);background-size:28px 28px}
+.t-h1{font-size:clamp(36px,4.5vw,60px);font-weight:800;line-height:1.1;letter-spacing:-0.03em}
+.t-h2{font-size:clamp(28px,3vw,44px);font-weight:700;line-height:1.2;letter-spacing:-0.02em}
+.t-h3{font-size:clamp(20px,2vw,28px);font-weight:700;line-height:1.3}
+.t-h4{font-size:18px;font-weight:700;line-height:1.4}
+.t-body{font-size:16px;font-weight:400;line-height:1.7}
+.t-body-lg{font-size:18px;font-weight:400;line-height:1.7}
+.t-data{font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:500}
+.c-orange{color:#FF5C00}.c-white{color:#FFFFFF}.c-dim{color:#9A9693}
+.card-surface{background:#181818;border:1px solid rgba(255,255,255,0.07)}
+.card-surface:hover{border-color:rgba(255,92,0,0.3)}
+.btn-primary{display:inline-flex;align-items:center;gap:10px;background:#FF5C00;color:#000;font-weight:800;font-size:14px;padding:14px 28px;border-radius:4px;border:1px solid #CC4900;cursor:pointer;transition:background 0.15s,transform 0.1s;white-space:nowrap;text-decoration:none}
+.btn-primary:hover{background:#FF7A2E;transform:translateY(-1px)}
+.btn-secondary{display:inline-flex;align-items:center;gap:10px;background:transparent;color:#fff;font-weight:700;font-size:14px;padding:14px 28px;border-radius:4px;border:1px solid rgba(255,255,255,0.2);cursor:pointer;transition:border-color 0.15s,background 0.15s;white-space:nowrap;text-decoration:none}
+.btn-secondary:hover{border-color:rgba(255,255,255,0.5);background:rgba(255,255,255,0.05)}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,10,10,0.95);border-bottom:1px solid rgba(255,255,255,0.07);backdrop-filter:blur(16px)}
+.nav-inner{max-width:1440px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 64px;height:72px}
+.nav-logo{font-size:16px;font-weight:800;letter-spacing:-0.02em;color:#fff;display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav-logo-dot{width:8px;height:8px;border-radius:50%;background:#FF5C00}
+.nav-item{position:relative}
+.nav-item>a,.nav-item>span{font-size:13px;font-weight:600;color:#9A9693;text-decoration:none;transition:color 0.15s;cursor:pointer;display:flex;align-items:center;gap:4px;padding:8px 0;white-space:nowrap}
+.nav-item>a:hover,.nav-item>span:hover{color:#fff}
+.nav-item>a.active-page{color:#FF5C00}
+.nav-chevron{font-size:14px;transition:transform 0.2s}
+.nav-item:hover .nav-chevron{transform:rotate(180deg)}
+.dropdown{position:absolute;top:calc(100% + 8px);left:0;background:#0F0F0F;border:1px solid rgba(255,255,255,0.09);border-radius:6px;padding:8px;min-width:200px;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity 0.18s,transform 0.18s,visibility 0.18s;z-index:200;box-shadow:0 16px 48px rgba(0,0,0,0.6)}
+.nav-item:hover .dropdown{opacity:1;visibility:visible;transform:translateY(0)}
+.dropdown a{display:flex;align-items:center;padding:9px 14px;font-size:13px;font-weight:500;color:#9A9693;text-decoration:none;border-radius:4px;transition:background 0.12s,color 0.12s}
+.dropdown a:hover{background:rgba(255,255,255,0.05);color:#fff}
+.dropdown-divider{height:1px;background:rgba(255,255,255,0.06);margin:4px 0}
+.dropdown-label{font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.25);padding:8px 14px 4px}
+.megamenu{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(-8px);background:#0F0F0F;border:1px solid rgba(255,255,255,0.09);border-radius:8px;padding:24px;width:760px;opacity:0;visibility:hidden;transition:opacity 0.18s,transform 0.18s,visibility 0.18s;z-index:200;box-shadow:0 24px 64px rgba(0,0,0,0.7)}
+.nav-item:hover .megamenu{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.mega-col-label{font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#FF5C00;margin-bottom:10px;padding:0 10px}
+.mega-link{display:block;padding:7px 10px;font-size:12px;font-weight:500;color:#9A9693;text-decoration:none;border-radius:3px;transition:background 0.1s,color 0.1s;white-space:nowrap}
+.mega-link:hover,.mega-link.featured{color:#FF5C00}
+section{padding:100px 64px}
+.section-inner{max-width:1440px;margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#FF5C00;margin-bottom:20px}
+.eyebrow::before{content:'';display:block;width:20px;height:1px;background:#FF5C00}
+.stat-num{font-size:clamp(36px,4vw,52px);font-weight:800;letter-spacing:-0.04em;color:#fff;line-height:1}
+.stat-suffix{color:#FF5C00}
+.stat-label{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#9A9693;margin-top:6px}
+.product-card{background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:6px;transition:border-color 0.2s,transform 0.2s}
+.product-card:hover{border-color:rgba(255,92,0,0.4);transform:translateY(-3px)}
+.product-tag{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#FF5C00;border:1px solid rgba(255,92,0,0.3);border-radius:2px;padding:3px 8px;display:inline-block;margin-bottom:12px}
+.spec-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.05);font-size:13px}
+.spec-row:last-child{border-bottom:none}
+.faq-item{border-bottom:1px solid rgba(255,255,255,0.07)}
+.faq-q{width:100%;text-align:left;background:none;border:none;display:flex;justify-content:space-between;align-items:center;padding:22px 0;cursor:pointer;gap:24px;font-family:'Manrope',sans-serif;font-size:16px;font-weight:700;color:#E5E2E1}
+.faq-q:hover{color:#fff}
+.faq-icon{flex-shrink:0;width:22px;height:22px;position:relative}
+.faq-icon::before,.faq-icon::after{content:'';position:absolute;background:#FF5C00;top:50%;left:50%;transform:translate(-50%,-50%);transition:transform 0.2s,opacity 0.2s}
+.faq-icon::before{width:14px;height:1.5px}
+.faq-icon::after{width:1.5px;height:14px}
+.faq-item.open .faq-icon::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+.faq-a{overflow:hidden;max-height:0;transition:max-height 0.3s ease,padding 0.3s ease}
+.faq-item.open .faq-a{max-height:300px;padding-bottom:22px}
+.faq-a p{color:#9A9693;font-size:15px;line-height:1.7}
+.testi-card{background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:6px;padding:32px}
+.feature-chip{background:rgba(255,92,0,0.08);border:1px solid rgba(255,92,0,0.2);border-radius:2px;padding:4px 10px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#FF5C00;text-transform:uppercase;letter-spacing:0.06em}
+.neutral-chip{background:#111;border:1px solid rgba(255,255,255,0.07);border-radius:2px;padding:3px 8px;font-size:11px;color:#9A9693}
+.breadcrumb{display:flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:28px}
+.breadcrumb a{color:#9A9693;text-decoration:none;transition:color 0.15s}
+.breadcrumb a:hover{color:#FF5C00}
+.breadcrumb .bc-sep{color:#9A9693}
+.breadcrumb .bc-cur{color:#E5E2E1}
+.page-hero{padding:160px 64px 80px;position:relative;overflow:hidden}
+.icon-box{width:44px;height:44px;border-radius:4px;background:rgba(255,92,0,0.1);border:1px solid rgba(255,92,0,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.process-step{position:relative;padding:32px;background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:6px}
+.process-step::before{content:attr(data-num);font-family:'JetBrains Mono',monospace;font-size:64px;font-weight:600;color:rgba(255,255,255,0.04);position:absolute;top:12px;right:20px;line-height:1}
+.download-card{background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:6px;padding:20px;display:flex;align-items:center;justify-content:space-between;gap:16px;transition:border-color 0.15s}
+.download-card:hover{border-color:rgba(255,92,0,0.3)}
+.industry-card{display:flex;flex-direction:column;align-items:flex-start;padding:28px 24px;gap:12px;background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:6px;cursor:pointer;transition:border-color 0.15s,background 0.15s;text-decoration:none}
+.industry-card:hover{border-color:rgba(255,92,0,0.35);background:#1E1E1E}
+#scroll-bar{position:fixed;top:0;left:0;height:2px;background:#FF5C00;z-index:200;width:0}
+.whatsapp-fab{position:fixed;bottom:28px;right:28px;z-index:90;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,0.35);cursor:pointer;text-decoration:none;transition:transform 0.15s}
+.whatsapp-fab:hover{transform:scale(1.08)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px}
+.hamburger span{display:block;width:22px;height:2px;background:#fff;border-radius:1px}
+.mobile-menu{display:none;position:fixed;top:72px;left:0;right:0;z-index:99;background:rgba(10,10,10,0.97);border-bottom:1px solid rgba(255,255,255,0.07);padding:24px 32px;flex-direction:column;gap:20px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-size:15px;font-weight:600;color:#9A9693;text-decoration:none}
+.mobile-menu a:hover{color:#fff}
+@media(max-width:1024px){section{padding:80px 32px}.nav-inner{padding:0 32px}.nav-links-wrap{display:none}.hamburger{display:flex}.page-hero{padding:120px 32px 60px}.megamenu{width:95vw;left:16px;transform:none}.nav-item:hover .megamenu{transform:none}}
+@media(max-width:640px){section{padding:64px 20px}.page-hero{padding:110px 20px 50px}}
+</style>
+</head>
+<body>
+<div id="scroll-bar"></div><nav>
+<div class="nav-inner">
+<a class="nav-logo" href="index.html">
+<span class="nav-logo-dot"></span>
+      URB ENGINEERING
+    </a>
+<div class="nav-links-wrap" style="display:flex;align-items:center;gap:28px;">
+<div class="nav-item">
+<span>About <span class="nav-chevron material-symbols-outlined" style="font-size:14px;line-height:1">expand_more</span></span>
+<div class="dropdown" style="min-width:200px">
+<div class="dropdown-label">Company</div>
+<a href="urb-about.html#company-overview">Company Overview</a>
+<a href="urb-about.html#our-story">Our Story</a>
+<a href="urb-about.html#founder">Founder</a>
+<a href="urb-about.html#core-values">Vision &amp; Mission</a>
+<div class="dropdown-divider"></div>
+<div class="dropdown-label">Credibility</div>
+<a href="urb-about.html#why-urb">Why Choose URB</a>
+<a href="urb-about.html#clients">Clients</a>
+<a href="urb-quality.html">Certifications</a>
+</div>
+</div>
+<div class="nav-item">
+<a href="urb-products.html">Products <span class="nav-chevron material-symbols-outlined" style="font-size:14px;line-height:1">expand_more</span></a>
+<div class="megamenu">
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;">
+<div>
+<div class="mega-col-label">Overhead Cranes</div>
+<a class="mega-link featured" href="urb-products.html#categories">All Overhead Cranes</a>
+<a class="mega-link" href="urb-product-single-girder-eot.html">Single Girder EOT</a>
+<a class="mega-link" href="urb-product-double-girder-eot.html">Double Girder EOT</a>
+<a class="mega-link" href="urb-product-explosion-proof-crane.html">Explosion Proof Crane</a>
+<a class="mega-link" href="urb-product-foundry-crane.html">Foundry Crane</a>
+</div>
+<div>
+<div class="mega-col-label">Gantry &amp; Goliath</div>
+<a class="mega-link featured" href="urb-products.html#categories">All Gantry Cranes</a>
+<a class="mega-link" href="urb-product-single-girder-gantry.html">Single Girder Gantry</a>
+<a class="mega-link" href="urb-product-double-girder-gantry.html">Double Girder Gantry</a>
+<a class="mega-link featured" href="urb-product-goliath-crane.html" style="margin-top:8px">Goliath Cranes</a>
+</div>
+<div>
+<div class="mega-col-label">Jib &amp; Hoists</div>
+<a class="mega-link featured" href="urb-products.html#categories">All Jib Cranes</a>
+<a class="mega-link" href="urb-product-pillar-jib-crane.html">Pillar Jib Crane</a>
+<div style="margin-top:8px"></div>
+<div class="mega-col-label">Hoists</div>
+<a class="mega-link featured" href="urb-products.html#categories">All Hoists</a>
+<a class="mega-link" href="urb-product-wire-rope-hoist.html">Electric Wire Rope</a>
+<a class="mega-link" href="urb-product-explosion-proof-hoist.html">Explosion Proof</a>
+</div>
+<div>
+<div class="mega-col-label">More Products</div>
+<a class="mega-link featured" href="urb-product-transfer-trolley.html">Transfer Trolleys</a>
+<a class="mega-link" href="urb-products.html#categories">Custom Solutions</a>
+<div style="margin-top:16px;padding:14px;background:rgba(255,92,0,0.07);border:1px solid rgba(255,92,0,0.2);border-radius:4px;">
+<div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#FF5C00;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:6px">Need help choosing?</div>
+<a href="urb-products.html#product-finder" style="font-size:12px;font-weight:700;color:#fff;text-decoration:none">Use Product Finder →</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="nav-item">
+<a href="urb-industries.html">Industries <span class="nav-chevron material-symbols-outlined" style="font-size:14px;line-height:1">expand_more</span></a>
+<div class="dropdown">
+<a href="urb-industry-steel.html">Steel Industry</a>
+<a href="urb-industry-construction.html">Construction</a>
+<a href="urb-industry-power.html">Power Plants</a>
+<a href="urb-industry-ports.html">Ports &amp; Logistics</a>
+<a href="urb-industry-railways.html">Railways</a>
+<div class="dropdown-divider"></div>
+<a href="urb-industries.html#warehousing">Warehousing</a>
+<a href="urb-industries.html#manufacturing-plants">Manufacturing Plants</a>
+<a href="urb-industries.html#automotive">Automotive</a>
+<a href="urb-industries.html#heavy-engineering">Heavy Engineering</a>
+<a href="urb-industries.html#infrastructure">Infrastructure</a>
+</div>
+</div>
+<div class="nav-item">
+<a href="urb-projects.html">Projects <span class="nav-chevron material-symbols-outlined" style="font-size:14px;line-height:1">expand_more</span></a>
+<div class="dropdown">
+<a href="urb-projects.html">Featured Projects</a>
+<a href="urb-projects.html#gallery">Case Studies</a>
+<a href="urb-projects.html#gallery">Project Gallery</a>
+</div>
+</div>
+<div class="nav-item">
+<a href="urb-manufacturing.html">Manufacturing <span class="nav-chevron material-symbols-outlined" style="font-size:14px;line-height:1">expand_more</span></a>
+<div class="dropdown">
+<a href="urb-manufacturing.html#facility">Facility Overview</a>
+<a href="urb-manufacturing.html#process">Production Process</a>
+<a href="urb-manufacturing.html#design">Design Department</a>
+</div>
+</div>
+<div class="nav-item">
+<a href="urb-quality.html">Quality <span class="nav-chevron material-symbols-outlined" style="font-size:14px;line-height:1">expand_more</span></a>
+<div class="dropdown">
+<a href="urb-quality.html">ISO Certification</a>
+<a href="urb-quality.html#downloads">Download Certificates</a>
+</div>
+</div>
+<div class="nav-item">
+<a href="urb-resources.html">Resources <span class="nav-chevron material-symbols-outlined" style="font-size:14px;line-height:1">expand_more</span></a>
+<div class="dropdown">
+<a href="urb-resources.html">Downloads</a>
+<a href="urb-resources.html#faq-list">FAQs</a>
+</div>
+</div>
+<a href="urb-contact.html" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#fff'" style="font-size:13px;font-weight:600;color:#9A9693;text-decoration:none;transition:color 0.15s">Contact</a>
+</div>
+<div style="display:flex;align-items:center;gap:16px;">
+<a class="btn-primary" href="urb-request-quote.html" style="padding:10px 20px;font-size:13px;">Request a Quote</a>
+<div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+</div>
+</div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+<a href="index.html">Home</a>
+<div class="mobile-nav-item">
+<button class="mobile-nav-trigger">About <span class="material-symbols-outlined" style="font-size:16px;">expand_more</span></button>
+<div class="mobile-submenu" style="display:none;">
+<a href="urb-about.html#company-overview">Company Overview</a>
+<a href="urb-about.html#our-story">Our Story</a>
+<a href="urb-about.html#founder">Founder</a>
+<a href="urb-about.html#core-values">Vision &amp; Mission</a>
+<a href="urb-about.html#why-urb">Why Choose URB</a>
+<a href="urb-about.html#clients">Clients</a>
+<a href="urb-quality.html">Certifications</a>
+</div>
+</div>
+<div class="mobile-nav-item">
+<button class="mobile-nav-trigger">Products <span class="material-symbols-outlined" style="font-size:16px;">expand_more</span></button>
+<div class="mobile-submenu" style="display:none;">
+<a href="urb-products.html">All Products</a>
+<a href="urb-product-single-girder-eot.html">Single Girder EOT</a>
+<a href="urb-product-double-girder-eot.html">Double Girder EOT</a>
+<a href="urb-product-explosion-proof-crane.html">Explosion Proof Crane</a>
+<a href="urb-product-foundry-crane.html">Foundry Crane</a>
+<a href="urb-product-single-girder-gantry.html">Single Girder Gantry</a>
+<a href="urb-product-double-girder-gantry.html">Double Girder Gantry</a>
+<a href="urb-product-goliath-crane.html">Goliath Crane</a>
+<a href="urb-product-pillar-jib-crane.html">Pillar Jib Crane</a>
+<a href="urb-product-wire-rope-hoist.html">Wire Rope Hoist</a>
+<a href="urb-product-explosion-proof-hoist.html">Explosion Proof Hoist</a>
+<a href="urb-product-transfer-trolley.html">Transfer Trolley</a>
+</div>
+</div>
+<div class="mobile-nav-item">
+<button class="mobile-nav-trigger">Industries <span class="material-symbols-outlined" style="font-size:16px;">expand_more</span></button>
+<div class="mobile-submenu" style="display:none;">
+<a href="urb-industries.html">All Industries</a>
+<a href="urb-industry-steel.html">Steel Industry</a>
+<a href="urb-industry-construction.html">Construction</a>
+<a href="urb-industry-power.html">Power Plants</a>
+<a href="urb-industry-ports.html">Ports &amp; Logistics</a>
+<a href="urb-industry-railways.html">Railways</a>
+</div>
+</div>
+<div class="mobile-nav-item">
+<button class="mobile-nav-trigger">Projects <span class="material-symbols-outlined" style="font-size:16px;">expand_more</span></button>
+<div class="mobile-submenu" style="display:none;">
+<a href="urb-projects.html">Featured Projects</a>
+<a href="urb-projects.html#gallery">Case Studies</a>
+<a href="urb-projects.html#gallery">Project Gallery</a>
+</div>
+</div>
+<div class="mobile-nav-item">
+<button class="mobile-nav-trigger">Manufacturing <span class="material-symbols-outlined" style="font-size:16px;">expand_more</span></button>
+<div class="mobile-submenu" style="display:none;">
+<a href="urb-manufacturing.html#facility">Facility Overview</a>
+<a href="urb-manufacturing.html#process">Production Process</a>
+<a href="urb-manufacturing.html#design">Design Department</a>
+</div>
+</div>
+<div class="mobile-nav-item">
+<button class="mobile-nav-trigger">Quality <span class="material-symbols-outlined" style="font-size:16px;">expand_more</span></button>
+<div class="mobile-submenu" style="display:none;">
+<a href="urb-quality.html">ISO Certification</a>
+<a href="urb-quality.html#downloads">Download Certificates</a>
+</div>
+</div>
+<div class="mobile-nav-item">
+<button class="mobile-nav-trigger">Resources <span class="material-symbols-outlined" style="font-size:16px;">expand_more</span></button>
+<div class="mobile-submenu" style="display:none;">
+<a href="urb-resources.html">Downloads</a>
+<a href="urb-resources.html#faq-list">FAQs</a>
+</div>
+</div>
+<a href="urb-contact.html">Contact</a>
+</div>
+<div class="page-hero blueprint-grid" style="background:#0A0A0A;">
+<div style="position:absolute;inset:0;background:linear-gradient(120deg,rgba(10,10,10,0.96) 45%,rgba(10,10,10,0.5) 100%);z-index:1;"></div>
+<img alt="Industrial crane installation" src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=1600&amp;q=80&amp;fit=crop" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:0.35;"/>
+<div class="section-inner" style="position:relative;z-index:2;">
+<div class="breadcrumb"><a href="index.html">Home</a><span class="bc-sep material-symbols-outlined" style="font-size:12px;">chevron_right</span><span class="bc-cur">Projects</span></div>
+<div style="max-width:680px;">
+<span class="eyebrow">Project Portfolio</span>
+<h1 class="t-h1 c-white" style="margin-bottom:20px;">500+ Installations.<br/><span style="color:#FF5C00;">Every One a Reference.</span></h1>
+<p class="t-body-lg c-dim" style="max-width:540px;margin-bottom:36px;">From a single 2-tonne jib crane for a workshop to a 100-tonne Goliath crane for a steel plant — every URB installation is delivered on time, to specification, with full quality documentation.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;"><a class="btn-primary" href="urb-request-quote.html"><span class="material-symbols-outlined" style="font-size:18px;">arrow_forward</span>Discuss Your Project</a><a class="btn-secondary" href="#gallery">View Gallery</a></div>
+</div></div></div>
+<!-- STATS -->
+<div style="background:#131313;border-top:1px solid rgba(255,255,255,0.06);border-bottom:1px solid rgba(255,255,255,0.06);">
+<div class="section-inner" style="padding:28px 64px;">
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:rgba(255,255,255,0.06);border-radius:4px;overflow:hidden;">
+<div style="background:#131313;padding:24px 16px;text-align:center;"><div class="stat-num" style="font-size:28px;">500<span class="stat-suffix">+</span></div><div class="stat-label">Projects Delivered</div></div>
+<div style="background:#131313;padding:24px 16px;text-align:center;"><div class="stat-num" style="font-size:28px;">28</div><div class="stat-label">States Covered</div></div>
+<div style="background:#131313;padding:24px 16px;text-align:center;"><div class="stat-num" style="font-size:28px;">10</div><div class="stat-label">Industries Served</div></div>
+<div style="background:#131313;padding:24px 16px;text-align:center;"><div class="stat-num" style="font-size:28px;">200<span class="stat-suffix">T</span></div><div class="stat-label">Max Capacity Delivered</div></div>
+<div style="background:#FF5C00;padding:24px 16px;text-align:center;"><div style="font-size:13px;font-family:'JetBrains Mono',monospace;font-weight:700;color:#000;">0 Penalties</div><div style="font-size:10px;font-family:'JetBrains Mono',monospace;color:rgba(0,0,0,0.65);text-transform:uppercase;letter-spacing:0.1em;margin-top:4px;">On-Time Track Record</div></div>
+</div></div></div>
+<!-- FILTER + GRID -->
+<section id="gallery" style="background:#0E0E0E;">
+<div class="section-inner">
+<div style="margin-bottom:40px;"><span class="eyebrow">All Projects</span><div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;"><h2 class="t-h2 c-white">Recent Installations</h2></div></div>
+<!-- Filter chips -->
+<div id="filter-bar" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:40px;"><button class="filter-chip active" onclick="filterProjects(this,'All')" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:8px 16px;border-radius:3px;border:1px solid rgba(255,92,0,0.4);background:rgba(255,92,0,0.12);color:#FF5C00;cursor:pointer;transition:all 0.15s;white-space:nowrap;">All</button><button class="filter-chip" onclick="filterProjects(this,'Overhead Cranes')" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:8px 16px;border-radius:3px;border:1px solid rgba(255,255,255,0.1);background:#181818;color:#9A9693;cursor:pointer;transition:all 0.15s;white-space:nowrap;">Overhead Cranes</button><button class="filter-chip" onclick="filterProjects(this,'Gantry Cranes')" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:8px 16px;border-radius:3px;border:1px solid rgba(255,255,255,0.1);background:#181818;color:#9A9693;cursor:pointer;transition:all 0.15s;white-space:nowrap;">Gantry Cranes</button><button class="filter-chip" onclick="filterProjects(this,'Goliath Cranes')" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:8px 16px;border-radius:3px;border:1px solid rgba(255,255,255,0.1);background:#181818;color:#9A9693;cursor:pointer;transition:all 0.15s;white-space:nowrap;">Goliath Cranes</button><button class="filter-chip" onclick="filterProjects(this,'Hoists')" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:8px 16px;border-radius:3px;border:1px solid rgba(255,255,255,0.1);background:#181818;color:#9A9693;cursor:pointer;transition:all 0.15s;white-space:nowrap;">Hoists</button><button class="filter-chip" onclick="filterProjects(this,'Construction')" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:8px 16px;border-radius:3px;border:1px solid rgba(255,255,255,0.1);background:#181818;color:#9A9693;cursor:pointer;transition:all 0.15s;white-space:nowrap;">Construction</button><button class="filter-chip" onclick="filterProjects(this,'Steel')" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:8px 16px;border-radius:3px;border:1px solid rgba(255,255,255,0.1);background:#181818;color:#9A9693;cursor:pointer;transition:all 0.15s;white-space:nowrap;">Steel</button><button class="filter-chip" onclick="filterProjects(this,'Power')" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:8px 16px;border-radius:3px;border:1px solid rgba(255,255,255,0.1);background:#181818;color:#9A9693;cursor:pointer;transition:all 0.15s;white-space:nowrap;">Power</button><button class="filter-chip" onclick="filterProjects(this,'Railways')" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:8px 16px;border-radius:3px;border:1px solid rgba(255,255,255,0.1);background:#181818;color:#9A9693;cursor:pointer;transition:all 0.15s;white-space:nowrap;">Railways</button><button class="filter-chip" onclick="filterProjects(this,'Ports')" style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:8px 16px;border-radius:3px;border:1px solid rgba(255,255,255,0.1);background:#181818;color:#9A9693;cursor:pointer;transition:all 0.15s;white-space:nowrap;">Ports</button></div>
+<div id="projects-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;"><div class="project-card" data-cat="Overhead Cranes" data-industry="Railways" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.transform='translateY(0)'" onmouseover="this.style.borderColor='rgba(255,92,0,0.4)';this.style.transform='translateY(-3px)'" style="background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:6px;overflow:hidden;transition:border-color 0.2s,transform 0.2s;">
+<div style="position:relative;">
+<img alt="50T Double Girder EOT Crane" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&amp;q=80&amp;fit=crop" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;"/>
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.85),transparent 55%);"></div>
+<div style="position:absolute;top:14px;left:14px;background:rgba(255,92,0,0.9);border-radius:2px;padding:3px 10px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:600;color:#000;text-transform:uppercase;letter-spacing:0.08em;">DELIVERED</span></div>
+<div style="position:absolute;top:14px;right:14px;background:rgba(10,10,10,0.8);border:1px solid rgba(255,255,255,0.1);border-radius:2px;padding:3px 8px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.06em;">Railways</span></div>
+<div style="position:absolute;bottom:14px;left:14px;right:14px;">
+<h4 style="font-size:15px;font-weight:700;color:#fff;margin-bottom:3px;">50T Double Girder EOT Crane</h4>
+<div style="font-size:12px;color:rgba(255,255,255,0.6);">RVNL Rail Yard · Rajasthan</div>
+</div></div>
+<div style="padding:18px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;">
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">50T</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Capacity</div></div>
+<div style="text-align:center;border-left:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">24m</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Span</div></div>
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">6 Weeks</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Delivery</div></div>
+</div></div><div class="project-card" data-cat="Goliath Cranes" data-industry="Steel" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.transform='translateY(0)'" onmouseover="this.style.borderColor='rgba(255,92,0,0.4)';this.style.transform='translateY(-3px)'" style="background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:6px;overflow:hidden;transition:border-color 0.2s,transform 0.2s;">
+<div style="position:relative;">
+<img alt="100T Goliath Crane" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&amp;q=80&amp;fit=crop" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;"/>
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.85),transparent 55%);"></div>
+<div style="position:absolute;top:14px;left:14px;background:rgba(255,92,0,0.9);border-radius:2px;padding:3px 10px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:600;color:#000;text-transform:uppercase;letter-spacing:0.08em;">DELIVERED</span></div>
+<div style="position:absolute;top:14px;right:14px;background:rgba(10,10,10,0.8);border:1px solid rgba(255,255,255,0.1);border-radius:2px;padding:3px 8px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.06em;">Steel</span></div>
+<div style="position:absolute;bottom:14px;left:14px;right:14px;">
+<h4 style="font-size:15px;font-weight:700;color:#fff;margin-bottom:3px;">100T Goliath Crane</h4>
+<div style="font-size:12px;color:rgba(255,255,255,0.6);">Tata Projects · Steel Plant, Jharkhand</div>
+</div></div>
+<div style="padding:18px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;">
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">100T</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Capacity</div></div>
+<div style="text-align:center;border-left:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">36m</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Span</div></div>
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">9 Weeks</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Delivery</div></div>
+</div></div><div class="project-card" data-cat="Overhead Cranes" data-industry="Construction" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.transform='translateY(0)'" onmouseover="this.style.borderColor='rgba(255,92,0,0.4)';this.style.transform='translateY(-3px)'" style="background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:6px;overflow:hidden;transition:border-color 0.2s,transform 0.2s;">
+<div style="position:relative;">
+<img alt="3× 20T EOT Cranes" src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=600&amp;q=80&amp;fit=crop" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;"/>
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.85),transparent 55%);"></div>
+<div style="position:absolute;top:14px;left:14px;background:rgba(255,92,0,0.9);border-radius:2px;padding:3px 10px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:600;color:#000;text-transform:uppercase;letter-spacing:0.08em;">DELIVERED</span></div>
+<div style="position:absolute;top:14px;right:14px;background:rgba(10,10,10,0.8);border:1px solid rgba(255,255,255,0.1);border-radius:2px;padding:3px 8px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.06em;">Construction</span></div>
+<div style="position:absolute;bottom:14px;left:14px;right:14px;">
+<h4 style="font-size:15px;font-weight:700;color:#fff;margin-bottom:3px;">3× 20T EOT Cranes</h4>
+<div style="font-size:12px;color:rgba(255,255,255,0.6);">L&amp;T Construction · Metro Rail, Delhi</div>
+</div></div>
+<div style="padding:18px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;">
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">20T ×3</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Capacity</div></div>
+<div style="text-align:center;border-left:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">18m</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Span</div></div>
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">4 Weeks</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Delivery</div></div>
+</div></div><div class="project-card" data-cat="Gantry Cranes" data-industry="Construction" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.transform='translateY(0)'" onmouseover="this.style.borderColor='rgba(255,92,0,0.4)';this.style.transform='translateY(-3px)'" style="background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:6px;overflow:hidden;transition:border-color 0.2s,transform 0.2s;">
+<div style="position:relative;">
+<img alt="15T Single Girder Gantry" src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&amp;q=80&amp;fit=crop" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;"/>
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.85),transparent 55%);"></div>
+<div style="position:absolute;top:14px;left:14px;background:rgba(255,92,0,0.9);border-radius:2px;padding:3px 10px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:600;color:#000;text-transform:uppercase;letter-spacing:0.08em;">DELIVERED</span></div>
+<div style="position:absolute;top:14px;right:14px;background:rgba(10,10,10,0.8);border:1px solid rgba(255,255,255,0.1);border-radius:2px;padding:3px 8px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.06em;">Construction</span></div>
+<div style="position:absolute;bottom:14px;left:14px;right:14px;">
+<h4 style="font-size:15px;font-weight:700;color:#fff;margin-bottom:3px;">15T Single Girder Gantry</h4>
+<div style="font-size:12px;color:rgba(255,255,255,0.6);">HCC Infrastructure · Bridge Project, MP</div>
+</div></div>
+<div style="padding:18px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;">
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">15T</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Capacity</div></div>
+<div style="text-align:center;border-left:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">12m</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Span</div></div>
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">3 Weeks</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Delivery</div></div>
+</div></div><div class="project-card" data-cat="Hoists" data-industry="Power" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.transform='translateY(0)'" onmouseover="this.style.borderColor='rgba(255,92,0,0.4)';this.style.transform='translateY(-3px)'" style="background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:6px;overflow:hidden;transition:border-color 0.2s,transform 0.2s;">
+<div style="position:relative;">
+<img alt="5T Explosion Proof Hoist" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&amp;q=80&amp;fit=crop" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;"/>
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.85),transparent 55%);"></div>
+<div style="position:absolute;top:14px;left:14px;background:rgba(255,92,0,0.9);border-radius:2px;padding:3px 10px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:600;color:#000;text-transform:uppercase;letter-spacing:0.08em;">DELIVERED</span></div>
+<div style="position:absolute;top:14px;right:14px;background:rgba(10,10,10,0.8);border:1px solid rgba(255,255,255,0.1);border-radius:2px;padding:3px 8px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.06em;">Power</span></div>
+<div style="position:absolute;bottom:14px;left:14px;right:14px;">
+<h4 style="font-size:15px;font-weight:700;color:#fff;margin-bottom:3px;">5T Explosion Proof Hoist</h4>
+<div style="font-size:12px;color:rgba(255,255,255,0.6);">ONGC Refinery · Gujarat</div>
+</div></div>
+<div style="padding:18px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;">
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">5T</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Capacity</div></div>
+<div style="text-align:center;border-left:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">—</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Span</div></div>
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">2 Weeks</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Delivery</div></div>
+</div></div><div class="project-card" data-cat="Gantry Cranes" data-industry="Ports" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.transform='translateY(0)'" onmouseover="this.style.borderColor='rgba(255,92,0,0.4)';this.style.transform='translateY(-3px)'" style="background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:6px;overflow:hidden;transition:border-color 0.2s,transform 0.2s;">
+<div style="position:relative;">
+<img alt="75T Double Girder Gantry" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&amp;q=80&amp;fit=crop" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;"/>
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.85),transparent 55%);"></div>
+<div style="position:absolute;top:14px;left:14px;background:rgba(255,92,0,0.9);border-radius:2px;padding:3px 10px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:600;color:#000;text-transform:uppercase;letter-spacing:0.08em;">DELIVERED</span></div>
+<div style="position:absolute;top:14px;right:14px;background:rgba(10,10,10,0.8);border:1px solid rgba(255,255,255,0.1);border-radius:2px;padding:3px 8px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.06em;">Ports</span></div>
+<div style="position:absolute;bottom:14px;left:14px;right:14px;">
+<h4 style="font-size:15px;font-weight:700;color:#fff;margin-bottom:3px;">75T Double Girder Gantry</h4>
+<div style="font-size:12px;color:rgba(255,255,255,0.6);">Port Authority · Mumbai</div>
+</div></div>
+<div style="padding:18px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;">
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">75T</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Capacity</div></div>
+<div style="text-align:center;border-left:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">30m</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Span</div></div>
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">10 Weeks</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Delivery</div></div>
+</div></div><div class="project-card" data-cat="Overhead Cranes" data-industry="Steel" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.transform='translateY(0)'" onmouseover="this.style.borderColor='rgba(255,92,0,0.4)';this.style.transform='translateY(-3px)'" style="background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:6px;overflow:hidden;transition:border-color 0.2s,transform 0.2s;">
+<div style="position:relative;">
+<img alt="10T Foundry Crane" src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=600&amp;q=80&amp;fit=crop" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;"/>
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.85),transparent 55%);"></div>
+<div style="position:absolute;top:14px;left:14px;background:rgba(255,92,0,0.9);border-radius:2px;padding:3px 10px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:600;color:#000;text-transform:uppercase;letter-spacing:0.08em;">DELIVERED</span></div>
+<div style="position:absolute;top:14px;right:14px;background:rgba(10,10,10,0.8);border:1px solid rgba(255,255,255,0.1);border-radius:2px;padding:3px 8px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.06em;">Steel</span></div>
+<div style="position:absolute;bottom:14px;left:14px;right:14px;">
+<h4 style="font-size:15px;font-weight:700;color:#fff;margin-bottom:3px;">10T Foundry Crane</h4>
+<div style="font-size:12px;color:rgba(255,255,255,0.6);">Steel Forge Ltd · Punjab</div>
+</div></div>
+<div style="padding:18px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;">
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">10T</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Capacity</div></div>
+<div style="text-align:center;border-left:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">16m</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Span</div></div>
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">5 Weeks</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Delivery</div></div>
+</div></div><div class="project-card" data-cat="Gantry Cranes" data-industry="Construction" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.transform='translateY(0)'" onmouseover="this.style.borderColor='rgba(255,92,0,0.4)';this.style.transform='translateY(-3px)'" style="background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:6px;overflow:hidden;transition:border-color 0.2s,transform 0.2s;">
+<div style="position:relative;">
+<img alt="30T Semi Gantry Crane" src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&amp;q=80&amp;fit=crop" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;"/>
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.85),transparent 55%);"></div>
+<div style="position:absolute;top:14px;left:14px;background:rgba(255,92,0,0.9);border-radius:2px;padding:3px 10px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:600;color:#000;text-transform:uppercase;letter-spacing:0.08em;">DELIVERED</span></div>
+<div style="position:absolute;top:14px;right:14px;background:rgba(10,10,10,0.8);border:1px solid rgba(255,255,255,0.1);border-radius:2px;padding:3px 8px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.06em;">Construction</span></div>
+<div style="position:absolute;bottom:14px;left:14px;right:14px;">
+<h4 style="font-size:15px;font-weight:700;color:#fff;margin-bottom:3px;">30T Semi Gantry Crane</h4>
+<div style="font-size:12px;color:rgba(255,255,255,0.6);">Afcons Infrastructure · UP</div>
+</div></div>
+<div style="padding:18px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;">
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">30T</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Capacity</div></div>
+<div style="text-align:center;border-left:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">20m</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Span</div></div>
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">6 Weeks</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Delivery</div></div>
+</div></div><div class="project-card" data-cat="Hoists" data-industry="Construction" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.transform='translateY(0)'" onmouseover="this.style.borderColor='rgba(255,92,0,0.4)';this.style.transform='translateY(-3px)'" style="background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:6px;overflow:hidden;transition:border-color 0.2s,transform 0.2s;">
+<div style="position:relative;">
+<img alt="2T Jib Cranes ×8" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&amp;q=80&amp;fit=crop" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;"/>
+<div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.85),transparent 55%);"></div>
+<div style="position:absolute;top:14px;left:14px;background:rgba(255,92,0,0.9);border-radius:2px;padding:3px 10px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:600;color:#000;text-transform:uppercase;letter-spacing:0.08em;">DELIVERED</span></div>
+<div style="position:absolute;top:14px;right:14px;background:rgba(10,10,10,0.8);border:1px solid rgba(255,255,255,0.1);border-radius:2px;padding:3px 8px;"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.06em;">Construction</span></div>
+<div style="position:absolute;bottom:14px;left:14px;right:14px;">
+<h4 style="font-size:15px;font-weight:700;color:#fff;margin-bottom:3px;">2T Jib Cranes ×8</h4>
+<div style="font-size:12px;color:rgba(255,255,255,0.6);">Automobile Assembly · Rajasthan</div>
+</div></div>
+<div style="padding:18px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;">
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">2T ×8</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Capacity</div></div>
+<div style="text-align:center;border-left:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">4m radius</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Span</div></div>
+<div style="text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">3 Weeks</div><div style="font-size:9px;color:#9A9693;text-transform:uppercase;letter-spacing:0.07em;margin-top:2px;">Delivery</div></div>
+</div></div></div></div></section>
+<!-- CASE STUDY HIGHLIGHT -->
+<section class="blueprint-grid-subtle" style="background:#0A0A0A;">
+<div class="section-inner">
+<div style="margin-bottom:48px;text-align:center;"><span class="eyebrow">Featured Case Study</span><h2 class="t-h2 c-white">100T Goliath Crane for Tata Projects</h2></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;">
+<div>
+<img alt="100T Goliath Crane Tata Projects" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&amp;q=80&amp;fit=crop" style="width:100%;border-radius:6px;border:1px solid rgba(255,255,255,0.07);display:block;margin-bottom:16px;"/>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;">
+<div style="background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:4px;padding:14px;text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">100T</div><div style="font-size:9px;color:#9A9693;margin-top:2px;text-transform:uppercase;letter-spacing:0.06em;">Capacity</div></div>
+<div style="background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:4px;padding:14px;text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">36m</div><div style="font-size:9px;color:#9A9693;margin-top:2px;text-transform:uppercase;letter-spacing:0.06em;">Span</div></div>
+<div style="background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:4px;padding:14px;text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">9 Wks</div><div style="font-size:9px;color:#9A9693;margin-top:2px;text-transform:uppercase;letter-spacing:0.06em;">Delivery</div></div>
+<div style="background:#181818;border:1px solid rgba(255,255,255,0.07);border-radius:4px;padding:14px;text-align:center;"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#FF5C00;">M7</div><div style="font-size:9px;color:#9A9693;margin-top:2px;text-transform:uppercase;letter-spacing:0.06em;">Duty Class</div></div>
+</div>
+</div>
+<div>
+<div style="margin-bottom:24px;"><h3 class="t-h4 c-white" style="color:#FF5C00;margin-bottom:10px;">The Challenge</h3><p style="font-size:14px;color:#9A9693;line-height:1.7;">Tata Projects required a 100T outdoor Goliath crane for a heavy steel fabrication yard in Jharkhand. The site experienced extreme temperatures (summer peaks of 48°C) and required the crane to operate two-shift (16 hours/day) at M7 duty class. Lead time was restricted to 9 weeks including installation.</p></div>
+<div style="margin-bottom:24px;"><h3 class="t-h4 c-white" style="color:#FF5C00;margin-bottom:10px;">The URB Solution</h3><p style="font-size:14px;color:#9A9693;line-height:1.7;">URB engineered a Double Girder Goliath crane with class H5 insulated motors, IP55 protection, VFD drives for smooth speed control, and a radio remote control system. Structural steel was fully certified with material test certs. Full NDT of all load-bearing welds was performed in-house before dispatch. Installation was completed in 6 days on site.</p></div>
+<div style="margin-bottom:28px;"><h3 class="t-h4 c-white" style="color:#FF5C00;margin-bottom:10px;">The Result</h3><p style="font-size:14px;color:#9A9693;line-height:1.7;">The crane has been operating two-shift continuously for 18 months without a single unplanned breakdown. Plant Head confirmed zero production delays attributable to crane failure in this period. Tata Projects placed a repeat order for a second unit within 12 months.</p></div>
+<div class="testi-card">
+<div style="font-size:28px;color:#FF5C00;font-weight:800;line-height:1;margin-bottom:10px;">"</div>
+<p style="font-size:14px;color:#E5E2E1;line-height:1.7;font-style:italic;margin-bottom:20px;">The engineering precision is evident. 18 months of two-shift operation, zero unplanned downtime. We placed a repeat order without even getting competing quotes.</p>
+<div style="display:flex;align-items:center;gap:12px;"><div style="width:36px;height:36px;border-radius:50%;background:#FF5C00;display:flex;align-items:center;justify-content:center;font-weight:800;color:#000;font-size:12px;">AM</div><div><div style="font-size:13px;font-weight:700;color:#fff;">Anil Mehta</div><div style="font-size:11px;color:#9A9693;">Plant Head, Tata Projects</div></div></div>
+</div>
+</div></div></div></section>
+<script>
+function filterProjects(btn, filter){
+  document.querySelectorAll('#filter-bar button').forEach(b=>{b.style.background='#181818';b.style.borderColor='rgba(255,255,255,0.1)';b.style.color='#9A9693'});
+  btn.style.background='rgba(255,92,0,0.12)';btn.style.borderColor='rgba(255,92,0,0.4)';btn.style.color='#FF5C00';
+  document.querySelectorAll('.project-card').forEach(card=>{
+    const show = filter==='All' || card.dataset.cat===filter || card.dataset.industry===filter;
+    card.style.display = show ? '' : 'none';
+  });
+}
+</script>
+<section class="blueprint-grid" style="background:#0E0E0E;padding:72px 64px;position:relative;overflow:hidden;">
+<div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,92,0,0.1) 0%,transparent 60%);pointer-events:none;"></div>
+<div class="section-inner" style="position:relative;">
+<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:32px;">
+<div style="max-width:560px;"><span class="eyebrow">Plan Your Installation</span><h2 class="t-h2 c-white" style="margin-bottom:16px;">Ready to Add Your Project to This Portfolio?</h2><p class="t-body c-dim">Tell us your crane requirement. Our engineers will size, specify, and deliver your crane within the agreed timeline — guaranteed.</p></div>
+<div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start;">
+<a class="btn-primary" href="urb-request-quote.html" style="font-size:15px;padding:16px 32px;"><span class="material-symbols-outlined" style="font-size:20px;">arrow_forward</span>Request a Quote</a>
+<a href="https://wa.me/916350492860" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#25D366'" style="display:inline-flex;align-items:center;gap:8px;color:#9A9693;font-size:13px;font-weight:600;text-decoration:none;" target="_blank"><svg fill="currentColor" height="15" viewbox="0 0 24 24" width="15"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>Chat on WhatsApp</a>
+<a href="tel:+916350492860" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#fff'" style="display:inline-flex;align-items:center;gap:8px;color:#9A9693;font-size:13px;font-weight:600;text-decoration:none;"><span class="material-symbols-outlined" style="font-size:16px;">call</span>+91 635 049 2860</a>
+</div></div></div></section><footer style="background:#060606;border-top:1px solid rgba(255,255,255,0.07);">
+<div class="section-inner" style="padding:64px 64px 0;">
+<div style="display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;padding-bottom:56px;border-bottom:1px solid rgba(255,255,255,0.07);">
+<div>
+<div style="display:flex;align-items:center;gap:8px;margin-bottom:16px;"><div style="width:8px;height:8px;border-radius:50%;background:#FF5C00;"></div><span style="font-size:15px;font-weight:800;letter-spacing:-0.02em;color:#fff;">URB ENGINEERING</span></div>
+<p style="color:#9A9693;font-size:13px;line-height:1.7;margin-bottom:20px;max-width:280px;">India's trusted manufacturer of heavy material handling equipment. ISO 9001:2015 certified. Delivering precision-engineered cranes since 2000.</p>
+<div style="display:flex;gap:4px;margin-bottom:20px;"><span style="background:rgba(255,92,0,0.1);border:1px solid rgba(255,92,0,0.25);border-radius:2px;padding:4px 8px;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:600;color:#FF5C00;text-transform:uppercase;letter-spacing:0.1em;">ISO 9001:2015</span><span style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:2px;padding:4px 8px;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:600;color:#9A9693;text-transform:uppercase;letter-spacing:0.1em;">MSME REGISTERED</span></div>
+<div style="display:flex;gap:10px;">
+<a href="urb-about.html" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="width:36px;height:36px;border:1px solid rgba(255,255,255,0.1);border-radius:4px;display:flex;align-items:center;justify-content:center;color:#9A9693;text-decoration:none;"><span class="material-symbols-outlined" style="font-size:16px;">link</span></a>
+<a href="mailto:sales@urbengg.com" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="width:36px;height:36px;border:1px solid rgba(255,255,255,0.1);border-radius:4px;display:flex;align-items:center;justify-content:center;color:#9A9693;text-decoration:none;"><span class="material-symbols-outlined" style="font-size:16px;">mail</span></a>
+<a href="tel:+916350492860" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="width:36px;height:36px;border:1px solid rgba(255,255,255,0.1);border-radius:4px;display:flex;align-items:center;justify-content:center;color:#9A9693;text-decoration:none;"><span class="material-symbols-outlined" style="font-size:16px;">call</span></a>
+</div></div>
+<div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:20px;">Company</div>
+<div style="display:flex;flex-direction:column;gap:12px;">
+<a href="urb-about.html" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="color:#9A9693;font-size:13px;text-decoration:none;">About Us</a>
+<a href="urb-about.html#founder" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="color:#9A9693;font-size:13px;text-decoration:none;">The Founder</a>
+<a href="urb-quality.html" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="color:#9A9693;font-size:13px;text-decoration:none;">Quality Policy</a>
+<a href="urb-about.html#clients" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="color:#9A9693;font-size:13px;text-decoration:none;">Our Clients</a>
+<a href="urb-projects.html" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="color:#9A9693;font-size:13px;text-decoration:none;">Gallery</a>
+<a href="urb-contact.html" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="color:#9A9693;font-size:13px;text-decoration:none;">Careers</a>
+</div></div>
+<div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:20px;">Product Range</div>
+<div style="display:flex;flex-direction:column;gap:12px;">
+<a href="urb-products.html" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="color:#9A9693;font-size:13px;text-decoration:none;">EOT / Overhead Cranes</a>
+<a href="urb-products.html" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="color:#9A9693;font-size:13px;text-decoration:none;">Gantry &amp; Goliath Cranes</a>
+<a href="urb-products.html" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="color:#9A9693;font-size:13px;text-decoration:none;">Electric Wire Rope Hoists</a>
+<a href="urb-products.html" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="color:#9A9693;font-size:13px;text-decoration:none;">Jib &amp; Manual Cranes</a>
+<a href="urb-products.html" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="color:#9A9693;font-size:13px;text-decoration:none;">Transfer Trolleys</a>
+<a href="urb-products.html" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="color:#9A9693;font-size:13px;text-decoration:none;">Custom Solutions</a>
+</div></div>
+<div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:20px;">Get in Touch</div>
+<div style="display:flex;flex-direction:column;gap:16px;">
+<div style="display:flex;gap:10px;align-items:flex-start;"><span class="material-symbols-outlined c-orange" style="font-size:16px;margin-top:1px;flex-shrink:0;">location_on</span><span style="color:#9A9693;font-size:13px;line-height:1.6;">G1-889-891 Chopanki Industrial Area,<br/>Bhiwadi, Rajasthan — 301707</span></div>
+<div style="display:flex;gap:10px;align-items:center;"><span class="material-symbols-outlined c-orange" style="font-size:16px;flex-shrink:0;">mail</span><a href="mailto:sales@urbengg.com" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="color:#9A9693;font-size:13px;text-decoration:none;">sales@urbengg.com</a></div>
+<div style="display:flex;gap:10px;align-items:center;"><span class="material-symbols-outlined c-orange" style="font-size:16px;flex-shrink:0;">call</span><a href="tel:+916350492860" style="color:#fff;font-size:14px;font-weight:700;text-decoration:none;">+91 635 049 2860</a></div>
+</div></div></div>
+<div style="display:flex;justify-content:space-between;align-items:center;padding:24px 0;flex-wrap:wrap;gap:16px;">
+<div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#9A9693;letter-spacing:0.08em;text-transform:uppercase;">© 2025 URB Engineering Pvt. Ltd. · Industrial Excellence Defined.</div>
+<div style="display:flex;gap:24px;">
+<a href="urb-about.html" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#9A9693;text-decoration:none;text-transform:uppercase;letter-spacing:0.08em;">Privacy Policy</a>
+<a href="urb-about.html" onmouseout="this.style.color='#9A9693'" onmouseover="this.style.color='#FF5C00'" style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#9A9693;text-decoration:none;text-transform:uppercase;letter-spacing:0.08em;">Terms of Use</a>
+<a href="urb-quality.html" style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#FF5C00;text-decoration:none;text-transform:uppercase;letter-spacing:0.08em;">ISO 9001:2015 Certified</a>
+</div></div></div></footer><a class="whatsapp-fab" href="https://wa.me/916350492860?text=Hi%20URB%20Engineering%2C%20I%20need%20a%20quote%20for%20a%20crane." rel="noopener" target="_blank" title="Chat on WhatsApp"><svg fill="white" height="28" viewbox="0 0 24 24" width="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg></a><script>
+// ── MASTER SCRIPTS & INTERACTIONS ──
+
+// 1. Dynamic Meta Tags & Schema Injection
+(function() {
+  const pagePath = window.location.pathname.split('/').pop() || 'index.html';
+  
+  // Meta tags
+  const metaData = [
+    { property: 'og:type', content: 'website' },
+    { property: 'og:site_name', content: 'URB Engineering' },
+    { property: 'og:image', content: 'https://www.urbengg.com/og-image.jpg' },
+    { property: 'og:url', content: `https://www.urbengg.com/${pagePath}` },
+    { name: 'twitter:card', content: 'summary_large_image' },
+    { name: 'robots', content: 'index, follow' }
+  ];
+  metaData.forEach(data => {
+    let meta = document.createElement('meta');
+    if (data.property) meta.setAttribute('property', data.property);
+    if (data.name) meta.setAttribute('name', data.name);
+    meta.setAttribute('content', data.content);
+    document.head.appendChild(meta);
+  });
+
+  // Canonical
+  let canonical = document.createElement('link');
+  canonical.setAttribute('rel', 'canonical');
+  canonical.setAttribute('href', `https://www.urbengg.com/${pagePath}`);
+  document.head.appendChild(canonical);
+
+  // Organization Schema
+  const schemaScript = document.createElement('script');
+  schemaScript.type = 'application/ld+json';
+  schemaScript.textContent = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "URB Engineering Private Limited",
+    "url": "https://www.urbengg.com",
+    "logo": "https://www.urbengg.com/logo.png",
+    "foundingDate": "2000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "G1-889-891, Chopanki Industrial Area",
+      "addressLocality": "Bhiwadi",
+      "addressRegion": "Rajasthan",
+      "postalCode": "301707",
+      "addressCountry": "IN"
+    },
+    "telephone": "+916350492860",
+    "email": "sales@urbengg.com",
+    "sameAs": []
+  });
+  document.head.appendChild(schemaScript);
+})();
+
+// 2. Styles Injection (WhatsApp Pulse, Cookie Banner, Back to Top, Toast, Mobile Menu, Light Mode)
+(function() {
+  const style = document.createElement('style');
+  style.textContent = `
+    @keyframes pulse-ring {
+      0% { box-shadow: 0 0 0 0 rgba(37,211,102,0.5); }
+      70% { box-shadow: 0 0 0 12px rgba(37,211,102,0); }
+      100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
+    }
+    .whatsapp-fab { animation: pulse-ring 2s infinite; }
+    .whatsapp-fab:hover, .whatsapp-fab.clicked { animation: none; }
+    
+    .mobile-nav-item { display: flex; flex-direction: column; width: 100%; }
+    .mobile-nav-trigger { display: flex; align-items: center; justify-content: space-between; width: 100%; background: none; border: none; color: #9A9693; font-size: 15px; font-weight: 600; padding: 8px 0; text-align: left; cursor: pointer; outline: none; }
+    .mobile-nav-trigger:hover { color: #fff; }
+    .mobile-submenu { display: none; flex-direction: column; gap: 12px; padding-left: 16px; margin-top: 8px; border-left: 1px solid rgba(255,92,0,0.2); }
+    .mobile-submenu a { font-size: 14px !important; color: #9A9693 !important; }
+    .mobile-submenu a:hover { color: #FF5C00 !important; }
+
+    /* Base dropdown & megamenu styles (required for pages like homepage that lack them) */
+    .nav-item {
+      position: relative;
+    }
+    .nav-item>a, .nav-item>span {
+      font-size: 13px;
+      font-weight: 600;
+      color: #9A9693;
+      text-decoration: none;
+      transition: color 0.15s;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      padding: 8px 0;
+      white-space: nowrap;
+    }
+    .nav-item>a:hover, .nav-item>span:hover {
+      color: #fff;
+    }
+    .nav-item>a.active-page {
+      color: #FF5C00;
+    }
+    .nav-chevron {
+      font-size: 14px;
+      transition: transform 0.2s;
+    }
+    .nav-item:hover .nav-chevron {
+      transform: rotate(180deg);
+    }
+    .dropdown {
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 0;
+      background: #0F0F0F;
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 6px;
+      padding: 8px;
+      min-width: 200px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-8px);
+      transition: opacity 0.18s, transform 0.18s, visibility 0.18s;
+      z-index: 200;
+      box-shadow: 0 16px 48px rgba(0,0,0,0.6);
+    }
+    .nav-item:hover .dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    .dropdown a {
+      display: flex;
+      align-items: center;
+      padding: 9px 14px;
+      font-size: 13px;
+      font-weight: 500;
+      color: #9A9693;
+      text-decoration: none;
+      border-radius: 4px;
+      transition: background 0.12s, color 0.12s;
+    }
+    .dropdown a:hover {
+      background: rgba(255,255,255,0.05);
+      color: #fff;
+    }
+    .dropdown-divider {
+      height: 1px;
+      background: rgba(255,255,255,0.06);
+      margin: 4px 0;
+    }
+    .dropdown-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.25);
+      padding: 8px 14px 4px;
+    }
+    .megamenu {
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 50%;
+      transform: translateX(-50%) translateY(-8px);
+      background: #0F0F0F;
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 8px;
+      padding: 24px;
+      width: 760px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.18s, transform 0.18s, visibility 0.18s;
+      z-index: 200;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.7);
+    }
+    .nav-item:hover .megamenu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+    .mega-col-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #FF5C00;
+      margin-bottom: 10px;
+      padding: 0 10px;
+    }
+    .mega-link {
+      display: block;
+      padding: 7px 10px;
+      font-size: 12px;
+      font-weight: 500;
+      color: #9A9693;
+      text-decoration: none;
+      border-radius: 3px;
+      transition: background 0.1s, color 0.1s;
+      white-space: nowrap;
+    }
+    .mega-link:hover, .mega-link.featured {
+      color: #FF5C00;
+    }
+
+    /* ── LIGHT MODE STYLES ── */
+    html.light, html.light body {
+      background: #F4F4F3 !important;
+      color: #1A1A19 !important;
+    }
+    html.light .bg-deep-charcoal {
+      background-color: #F4F4F3 !important;
+    }
+    html.light .bg-surface {
+      background-color: #FFFFFF !important;
+    }
+    html.light .bg-surface-low {
+      background-color: #EBEAEA !important;
+    }
+    html.light .text-on-surface {
+      color: #1A1A19 !important;
+    }
+    html.light .text-on-surface-dim {
+      color: #625E5B !important;
+    }
+    html.light .c-white {
+      color: #1A1A19 !important;
+    }
+    html.light .c-dim {
+      color: #625E5B !important;
+    }
+    
+    /* Dynamic background overrides (Hex & Normalized RGB) */
+    html.light [style*="background:#0A0A0A"],
+    html.light [style*="background: #0A0A0A"],
+    html.light [style*="rgb(10, 10, 10)"],
+    html.light [style*="background:#0E0E0E"],
+    html.light [style*="background: #0E0E0E"],
+    html.light [style*="rgb(14, 14, 14)"],
+    html.light [style*="background:#060606"],
+    html.light [style*="background: #060606"],
+    html.light [style*="rgb(6, 6, 6)"],
+    html.light [style*="background:#080808"],
+    html.light [style*="background: #080808"],
+    html.light [style*="rgb(8, 8, 8)"],
+    html.light [style*="background:#0D0D0D"],
+    html.light [style*="background: #0D0D0D"],
+    html.light [style*="rgb(13, 13, 13)"],
+    html.light [style*="background:#000"],
+    html.light [style*="background: #000"],
+    html.light [style*="background:#000000"],
+    html.light [style*="background: #000000"],
+    html.light [style*="rgb(0, 0, 0)"] {
+      background-color: #F4F4F3 !important;
+      background: #F4F4F3 !important;
+    }
+    html.light [style*="background:#131313"],
+    html.light [style*="background: #131313"],
+    html.light [style*="rgb(19, 19, 19)"],
+    html.light [style*="background:#181818"],
+    html.light [style*="background: #181818"],
+    html.light [style*="rgb(24, 24, 24)"],
+    html.light [style*="background:#111"],
+    html.light [style*="background: #111"],
+    html.light [style*="rgb(17, 17, 17)"],
+    html.light [style*="background:#1A1A1A"],
+    html.light [style*="background: #1A1A1A"],
+    html.light [style*="rgb(26, 26, 26)"],
+    html.light [style*="background:#1E1E1E"],
+    html.light [style*="background: #1E1E1E"],
+    html.light [style*="rgb(30, 30, 30)"],
+    html.light [style*="background:#151515"],
+    html.light [style*="background: #151515"],
+    html.light [style*="rgb(21, 21, 21)"],
+    html.light [style*="background:#0F0F0F"],
+    html.light [style*="background: #0F0F0F"],
+    html.light [style*="rgb(15, 15, 15)"] {
+      background-color: #FFFFFF !important;
+      background: #FFFFFF !important;
+    }
+    
+    /* Dynamic text overrides (Hex & Normalized RGB/RGBA) */
+    html.light [style*="color:#9A9693"],
+    html.light [style*="color: #9A9693"],
+    html.light [style*="rgb(154, 150, 147)"],
+    html.light [style*="color:rgba(255,255,255,0.6)"],
+    html.light [style*="color: rgba(255,255,255,0.6)"],
+    html.light [style*="rgba(255, 255, 255, 0.6)"],
+    html.light [style*="color:rgba(255,255,255,0.7)"],
+    html.light [style*="color: rgba(255,255,255,0.7)"],
+    html.light [style*="rgba(255, 255, 255, 0.7)"] {
+      color: #625E5B !important;
+    }
+    html.light [style*="color:#E5E2E1"],
+    html.light [style*="color: #E5E2E1"],
+    html.light [style*="rgb(229, 226, 225)"],
+    html.light [style*="color:#fff"],
+    html.light [style*="color: #fff"],
+    html.light [style*="color:#ffffff"],
+    html.light [style*="color: #ffffff"],
+    html.light [style*="rgb(255, 255, 255)"],
+    html.light [style*="color:rgba(255,255,255,0.95)"],
+    html.light [style*="color: rgba(255,255,255,0.95)"],
+    html.light [style*="rgba(255, 255, 255, 0.95)"] {
+      color: #1A1A19 !important;
+    }
+
+    /* Dynamic border/line overrides */
+    html.light [style*="rgba(255,255,255,0.06)"],
+    html.light [style*="rgba(255,255,255,0.07)"],
+    html.light [style*="rgba(255,255,255,0.08)"],
+    html.light [style*="rgba(255,255,255,0.1)"],
+    html.light [style*="rgba(255,255,255,0.15)"],
+    html.light [style*="rgba(255,255,255,0.2)"],
+    html.light [style*="rgba(255, 255, 255, 0.06)"],
+    html.light [style*="rgba(255, 255, 255, 0.07)"],
+    html.light [style*="rgba(255, 255, 255, 0.08)"],
+    html.light [style*="rgba(255, 255, 255, 0.1)"],
+    html.light [style*="rgba(255, 255, 255, 0.15)"],
+    html.light [style*="rgba(255, 255, 255, 0.2)"],
+    html.light [style*="background:rgba(255,255,255,0.06)"],
+    html.light [style*="background: rgba(255,255,255,0.06)"],
+    html.light [style*="background:rgba(255,255,255,0.08)"],
+    html.light [style*="background: rgba(255,255,255,0.08)"],
+    html.light [style*="background: rgba(255, 255, 255, 0.06)"],
+    html.light [style*="background: rgba(255, 255, 255, 0.08)"] {
+      border-color: rgba(0,0,0,0.08) !important;
+      background-color: rgba(0,0,0,0.08) !important;
+    }
+
+    html.light footer {
+      background: #EBEAEA !important;
+      border-top-color: rgba(0,0,0,0.08) !important;
+    }
+    html.light footer p, html.light footer a {
+      color: #625E5B !important;
+    }
+    html.light footer a:hover {
+      color: #FF5C00 !important;
+    }
+    html.light footer span, html.light footer div {
+      color: #1A1A19 !important;
+    }
+    html.light nav {
+      background: rgba(244,244,243,0.95) !important;
+      border-bottom-color: rgba(0,0,0,0.08) !important;
+    }
+    html.light .nav-logo {
+      color: #1A1A19 !important;
+    }
+    html.light .nav-item>a, html.light .nav-item>span {
+      color: #625E5B !important;
+    }
+    html.light .nav-item>a:hover, html.light .nav-item>span:hover {
+      color: #1A1A19 !important;
+    }
+    html.light .dropdown, html.light .megamenu {
+      background: #FFFFFF !important;
+      border-color: rgba(0,0,0,0.08) !important;
+    }
+    html.light .dropdown a, html.light .mega-link {
+      color: #625E5B !important;
+    }
+    html.light .dropdown a:hover, html.light .mega-link:hover {
+      background: rgba(0,0,0,0.04) !important;
+      color: #1A1A19 !important;
+    }
+    html.light .dropdown-divider {
+      background: rgba(0,0,0,0.08) !important;
+    }
+    html.light .dropdown-label {
+      color: rgba(0,0,0,0.3) !important;
+    }
+    html.light .card-surface, html.light .product-card, html.light .testi-card, html.light .process-step, html.light .download-card, html.light .industry-card {
+      background: #FFFFFF !important;
+      border-color: rgba(0,0,0,0.08) !important;
+    }
+    html.light .spec-row {
+      border-bottom-color: rgba(0,0,0,0.06) !important;
+    }
+    html.light .spec-row span:last-child {
+      color: #1A1A19 !important;
+    }
+    html.light .faq-q {
+      color: #1A1A19 !important;
+    }
+    html.light .faq-q:hover {
+      color: #000000 !important;
+    }
+    html.light .faq-a p {
+      color: #625E5B !important;
+    }
+    html.light .faq-item {
+      border-bottom-color: rgba(0,0,0,0.08) !important;
+    }
+    html.light .blueprint-grid {
+      background-image: radial-gradient(circle,rgba(255,92,0,0.12) 1px,transparent 1px) !important;
+    }
+    html.light .blueprint-grid-subtle {
+      background-image: radial-gradient(circle,rgba(0,0,0,0.04) 1px,transparent 1px) !important;
+    }
+    html.light input, html.light textarea, html.light select {
+      background: #FFFFFF !important;
+      border-color: rgba(0,0,0,0.15) !important;
+      color: #1A1A19 !important;
+    }
+    html.light input:focus, html.light textarea:focus, html.light select:focus {
+      border-color: #FF5C00 !important;
+    }
+    html.light .btn-secondary {
+      color: #1A1A19 !important;
+      border-color: rgba(0,0,0,0.2) !important;
+    }
+    html.light .btn-secondary:hover {
+      background: rgba(0,0,0,0.05) !important;
+      border-color: rgba(0,0,0,0.4) !important;
+    }
+    html.light #cookie-banner {
+      background: #FFFFFF !important;
+      border-top-color: rgba(0,0,0,0.08) !important;
+      box-shadow: 0 -8px 32px rgba(0,0,0,0.05) !important;
+    }
+    html.light #cookie-banner p {
+      color: #625E5B !important;
+    }
+    html.light #toast-notification {
+      background: #FFFFFF !important;
+      color: #1A1A19 !important;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.05) !important;
+    }
+    html.light .border-white\/10,
+    html.light .border-white\/5,
+    html.light .border-white\/20,
+    html.light [style*="border: 1px solid rgba(255,255,255,0.07)"],
+    html.light [style*="border-top:1px solid rgba(255,255,255,0.07)"],
+    html.light [style*="border-bottom:1px solid rgba(255,255,255,0.07)"],
+    html.light [style*="border:1px solid rgba(255,255,255,0.07)"],
+    html.light [style*="border: 1px solid rgba(255, 255, 255, 0.07)"] {
+      border-color: rgba(0,0,0,0.08) !important;
+    }
+    html.light .mobile-menu {
+      background: rgba(244,244,243,0.97) !important;
+      border-bottom-color: rgba(0,0,0,0.08) !important;
+    }
+    html.light .mobile-menu a, html.light .mobile-nav-trigger {
+      color: #625E5B !important;
+    }
+    html.light .mobile-menu a:hover, html.light .mobile-nav-trigger:hover {
+      color: #1A1A19 !important;
+    }
+    html.light .neutral-chip {
+      background: #EBEAEA !important;
+      border-color: rgba(0,0,0,0.08) !important;
+      color: #625E5B !important;
+    }
+    html.light .breadcrumb .bc-cur {
+      color: #1A1A19 !important;
+    }
+    html.light .process-step::before {
+      color: rgba(0,0,0,0.04) !important;
+    }
+    html.light .hamburger span {
+      background: #1A1A19 !important;
+    }
+    html.light [style*="color:#fff"],
+    html.light [style*="color:#ffffff"],
+    html.light [style*="color: #fff"],
+    html.light [style*="color: #ffffff"],
+    html.light [style*="color:rgb(255,255,255)"],
+    html.light [style*="color: rgb(255, 255, 255)"] {
+      color: #1A1A19 !important;
+    }
+  `;
+  document.head.appendChild(style);
+})();
+
+// 3. Navigation Links and DOM Loaded Setup
+document.addEventListener('DOMContentLoaded', () => {
+  // Page Transition: Fade in
+  document.body.style.opacity = '0';
+  document.body.style.transition = 'opacity 0.25s ease';
+  setTimeout(() => document.body.style.opacity = '1', 50);
+
+  // Active page highlights
+  const currentFile = window.location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('.nav-links-wrap a, .mobile-menu a').forEach(a => {
+    const hrefAttr = a.getAttribute('href');
+    if (hrefAttr && hrefAttr.split('#')[0] === currentFile) {
+      a.classList.add('active-page');
+      a.style.color = '#FF5C00';
+      const parentItem = a.closest('.nav-item');
+      if (parentItem) parentItem.classList.add('active');
+    }
+  });
+
+  // Inject Cookie Consent Banner if not accepted
+  if (!localStorage.getItem('urb_cookies_accepted')) {
+    const cookieBanner = document.createElement('div');
+    cookieBanner.id = 'cookie-banner';
+    cookieBanner.style.cssText = 'position:fixed; bottom:0; left:0; right:0; background:#181818; border-top:1px solid rgba(255,255,255,0.07); padding:16px 64px; z-index:400; display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; box-shadow:0 -8px 32px rgba(0,0,0,0.5); transition: opacity 0.3s ease;';
+    cookieBanner.innerHTML = `
+      <p style="color:#9A9693; font-size:13px; margin:0; font-family:sans-serif;">We use cookies to improve your experience. By continuing you agree to our Privacy Policy.</p>
+      <button class="btn-primary" style="padding:8px 16px; font-size:12px; border-radius:4px;" onclick="acceptCookies()">Accept</button>
+    `;
+    document.body.appendChild(cookieBanner);
+  }
+
+  // Inject Back to Top Button
+  const bttBtn = document.createElement('button');
+  bttBtn.id = 'back-to-top';
+  bttBtn.style.cssText = 'display:none; position:fixed; bottom:28px; left:28px; z-index:90; width:56px; height:56px; border-radius:50%; background:#FF5C00; border:1px solid #CC4900; color:#000; align-items:center; justify-content:center; cursor:pointer; box-shadow:0 4px 20px rgba(255,92,0,0.35); transition:transform 0.15s, opacity 0.15s; outline:none;';
+  bttBtn.innerHTML = '<span class="material-symbols-outlined" style="font-size:28px; font-weight:800; display:block;">keyboard_arrow_up</span>';
+  bttBtn.onclick = scrollToTop;
+  document.body.appendChild(bttBtn);
+
+  // Setup mobile accordion sub-menus
+  setupMobileAccordion();
+
+  // Card Hover Animations loop
+  document.querySelectorAll('.product-card, .card-surface, .industry-card, .testi-card, .process-step').forEach(card => {
+    card.style.transition = 'all 0.2s ease';
+    card.style.transform = 'translateY(0)';
+    card.addEventListener('mouseenter', () => {
+      card.style.transform = 'translateY(-3px)';
+      card.style.borderColor = 'rgba(255,92,0,0.35)';
+    });
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = 'translateY(0)';
+      card.style.borderColor = 'rgba(255,255,255,0.07)';
+    });
+  });
+
+  // Phone and Email Copy Setup
+  document.querySelectorAll('.copyable-phone').forEach(el => {
+    el.style.cursor = 'pointer';
+    el.addEventListener('click', e => {
+      e.preventDefault();
+      copyToClipboard(el.textContent.trim(), 'Phone number');
+    });
+  });
+  document.querySelectorAll('.copyable-email').forEach(el => {
+    el.style.cursor = 'pointer';
+    el.addEventListener('click', e => {
+      e.preventDefault();
+      copyToClipboard(el.textContent.trim(), 'Email address');
+    });
+  });
+
+  // Simulated download button behavior
+  document.querySelectorAll('a[href="#"]').forEach(a => {
+    if (a.textContent.includes('Download') || a.querySelector('.material-symbols-outlined')?.textContent === 'download') {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        const originalContent = a.innerHTML;
+        a.innerHTML = `Downloading… <span class="material-symbols-outlined" style="font-size:16px; animation:spin 1s linear infinite;">autorenew</span>`;
+        a.style.pointerEvents = 'none';
+        
+        if (!document.getElementById('spin-style')) {
+          const s = document.createElement('style');
+          s.id = 'spin-style';
+          s.textContent = '@keyframes spin { 100% { transform: rotate(360deg); } }';
+          document.head.appendChild(s);
+        }
+
+        setTimeout(() => {
+          a.innerHTML = originalContent;
+          a.style.pointerEvents = 'auto';
+          showToast('Download started (Simulated)');
+        }, 1500);
+      });
+    }
+  });
+
+  // WhatsApp FAB click listener
+  document.querySelectorAll('.whatsapp-fab').forEach(fab => {
+    fab.addEventListener('click', () => {
+      fab.classList.add('clicked');
+    });
+  });
+
+  // Setup smooth page transitions for links
+  document.querySelectorAll('a').forEach(a => {
+    const href = a.getAttribute('href');
+    if (href && !href.startsWith('#') && !href.startsWith('mailto:') && !href.startsWith('tel:') && a.target !== '_blank') {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        document.body.style.opacity = '0';
+        setTimeout(() => { window.location.href = a.href; }, 200);
+      });
+    }
+  });
+
+  // Image Lazy Loading for elements below the fold
+  const images = Array.from(document.querySelectorAll('img'));
+  images.forEach((img, index) => {
+    if (index > 0 && !img.hasAttribute('loading')) {
+      img.setAttribute('loading', 'lazy');
+    }
+  });
+
+  // Inject Theme Toggle Button in Header
+  const headerRight = document.querySelector('nav .nav-inner div[style*="align-items:center"]');
+  if (headerRight) {
+    const toggleBtn = document.createElement('button');
+    toggleBtn.id = 'theme-toggle';
+    toggleBtn.style.cssText = 'background:none; border:none; color:#9A9693; cursor:pointer; display:flex; align-items:center; justify-content:center; padding:8px; outline:none; transition:color 0.15s; margin-right:8px;';
+    toggleBtn.innerHTML = '<span class="material-symbols-outlined" style="font-size:20px;">light_mode</span>';
+    toggleBtn.title = 'Toggle Theme';
+    toggleBtn.onmouseover = () => { toggleBtn.style.color = document.documentElement.classList.contains('light') ? '#000' : '#fff'; };
+    toggleBtn.onmouseout = () => { toggleBtn.style.color = document.documentElement.classList.contains('light') ? '#1A1A19' : '#9A9693'; };
+    
+    toggleBtn.onclick = () => {
+      const isLight = document.documentElement.classList.toggle('light');
+      document.documentElement.classList.toggle('dark', !isLight);
+      localStorage.setItem('urb_theme', isLight ? 'light' : 'dark');
+      updateThemeUI();
+    };
+    
+    headerRight.insertBefore(toggleBtn, headerRight.firstChild);
+  }
+
+  // In mobile menu, also inject a theme toggle option
+  const mobileMenu = document.getElementById('mobileMenu');
+  if (mobileMenu) {
+    const mobileToggleDiv = document.createElement('div');
+    mobileToggleDiv.className = 'mobile-nav-item';
+    mobileToggleDiv.innerHTML = `
+      <button class="mobile-nav-trigger" id="mobile-theme-toggle" style="justify-content: flex-start; gap: 8px;">
+        <span class="material-symbols-outlined" style="font-size:20px;">light_mode</span>
+        <span>Toggle Theme</span>
+      </button>
+    `;
+    mobileToggleDiv.querySelector('button').onclick = () => {
+      const isLight = document.documentElement.classList.toggle('light');
+      document.documentElement.classList.toggle('dark', !isLight);
+      localStorage.setItem('urb_theme', isLight ? 'light' : 'dark');
+      updateThemeUI();
+    };
+    mobileMenu.appendChild(mobileToggleDiv);
+  }
+
+  updateThemeUI();
+});
+
+// 4. Scroll listener (Progress bar & Back to Top button)
+window.addEventListener('scroll', () => {
+  const h = document.documentElement, b = document.body;
+  const pct = (h.scrollTop || b.scrollTop) / ((h.scrollHeight || b.scrollHeight) - h.clientHeight) * 100;
+  const bar = document.getElementById('scroll-bar');
+  if (bar) bar.style.width = pct + '%';
+
+  const topBtn = document.getElementById('back-to-top');
+  if (topBtn) {
+    if ((h.scrollTop || b.scrollTop) > 400) {
+      topBtn.style.display = 'flex';
+    } else {
+      topBtn.style.display = 'none';
+    }
+  }
+}, { passive: true });
+
+// 5. Helper Functions
+
+function scrollToTop() {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function acceptCookies() {
+  localStorage.setItem('urb_cookies_accepted', 'true');
+  const banner = document.getElementById('cookie-banner');
+  if (banner) {
+    banner.style.opacity = '0';
+    setTimeout(() => banner.style.display = 'none', 300);
+  }
+}
+
+function showToast(message) {
+  let toast = document.getElementById('toast-notification');
+  if (!toast) {
+    toast = document.createElement('div');
+    toast.id = 'toast-notification';
+    toast.style.cssText = 'position:fixed; bottom:28px; right:100px; z-index:300; background:#181818; border:1px solid #FF5C00; color:#E5E2E1; padding:12px 24px; borderRadius:4px; fontFamily:"JetBrains Mono", monospace; fontSize:12px; transition:opacity 0.3s ease; boxShadow:0 8px 32px rgba(0,0,0,0.5); opacity:0;';
+    toast.style.borderRadius = '4px';
+    document.body.appendChild(toast);
+  }
+  toast.textContent = message;
+  toast.style.display = 'block';
+  setTimeout(() => { toast.style.opacity = '1'; }, 10);
+  setTimeout(() => {
+    toast.style.opacity = '0';
+    setTimeout(() => { toast.style.display = 'none'; }, 300);
+  }, 2000);
+}
+
+function copyToClipboard(text, type) {
+  navigator.clipboard.writeText(text).then(() => {
+    showToast(`${type} copied to clipboard!`);
+  }).catch(() => {
+    showToast('Failed to copy to clipboard');
+  });
+}
+
+// Mobile Menu toggling and Click Outside Close
+function toggleMenu() {
+  const menu = document.getElementById('mobileMenu');
+  if (menu) menu.classList.toggle('open');
+}
+
+window.addEventListener('click', e => {
+  const menu = document.getElementById('mobileMenu');
+  const hamburger = document.querySelector('.hamburger');
+  if (menu && menu.classList.contains('open')) {
+    if (!menu.contains(e.target) && !hamburger.contains(e.target)) {
+      menu.classList.remove('open');
+    }
+  }
+});
+
+// Setup Mobile Accordion Menu
+function setupMobileAccordion() {
+  const triggers = document.querySelectorAll('.mobile-nav-trigger');
+  triggers.forEach(trigger => {
+    trigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      const submenu = trigger.nextElementSibling;
+      const chevron = trigger.querySelector('.material-symbols-outlined');
+      const isOpen = submenu.style.display === 'flex';
+      
+      // Close all submenus
+      document.querySelectorAll('.mobile-submenu').forEach(el => el.style.display = 'none');
+      document.querySelectorAll('.mobile-nav-trigger .material-symbols-outlined').forEach(el => el.style.transform = 'none');
+
+      if (!isOpen) {
+        submenu.style.display = 'flex';
+        if (chevron) chevron.style.transform = 'rotate(180deg)';
+      }
+    });
+  });
+}
+
+// Form validation functions
+function submitContact(btn) {
+  const nameEl = document.getElementById('name');
+  const companyEl = document.getElementById('company');
+  const mobileEl = document.getElementById('mobile');
+  const emailEl = document.getElementById('email');
+  const inputs = [nameEl, companyEl, mobileEl, emailEl];
+  let valid = true;
+  
+  inputs.forEach(el => {
+    if (el) {
+      if (!el.value.trim()) {
+        el.style.borderColor = '#C0392B';
+        valid = false;
+      } else {
+        el.style.borderColor = 'rgba(255,255,255,0.1)';
+      }
+    }
+  });
+
+  if (valid) {
+    btn.textContent = 'Submitted ✓';
+    btn.style.background = '#27AE60';
+    btn.style.borderColor = '#27AE60';
+    btn.disabled = true;
+    
+    const msg = document.createElement('p');
+    msg.style.cssText = 'color:#27AE60; font-size:13px; margin-top:12px; text-align:center; font-family:"JetBrains Mono", monospace;';
+    msg.textContent = 'Thank you! Message sent successfully.';
+    btn.parentNode.appendChild(msg);
+  }
+}
+
+function submitQuote(btn) {
+  const nameEl = document.getElementById('name');
+  const companyEl = document.getElementById('company');
+  const mobileEl = document.getElementById('mobile');
+  const emailEl = document.getElementById('email');
+  const inputs = [nameEl, companyEl, mobileEl, emailEl];
+  let valid = true;
+  
+  inputs.forEach(el => {
+    if (el) {
+      if (!el.value.trim()) {
+        el.style.borderColor = '#C0392B';
+        valid = false;
+      } else {
+        el.style.borderColor = 'rgba(255,255,255,0.1)';
+      }
+    }
+  });
+
+  if (valid) {
+    btn.textContent = 'Submitted ✓';
+    btn.style.background = '#27AE60';
+    btn.style.borderColor = '#27AE60';
+    btn.disabled = true;
+    
+    const msg = document.createElement('p');
+    msg.style.cssText = 'color:#27AE60; font-size:13px; margin-top:12px; text-align:center; font-family:"JetBrains Mono", monospace;';
+    msg.textContent = 'Thank you! Quote request submitted.';
+    btn.parentNode.appendChild(msg);
+  }
+}
+
+function updateThemeUI() {
+  const isLight = document.documentElement.classList.contains('light');
+  const btn = document.getElementById('theme-toggle');
+  const mBtn = document.getElementById('mobile-theme-toggle');
+  
+  if (isLight) {
+    if (btn) {
+      btn.innerHTML = '<span class="material-symbols-outlined" style="font-size:20px;">dark_mode</span>';
+      btn.style.color = '#1A1A19';
+    }
+    if (mBtn) {
+      mBtn.innerHTML = '<span class="material-symbols-outlined" style="font-size:20px;">dark_mode</span><span>Dark Mode</span>';
+      mBtn.style.color = '#1A1A19';
+    }
+  } else {
+    if (btn) {
+      btn.innerHTML = '<span class="material-symbols-outlined" style="font-size:20px;">light_mode</span>';
+      btn.style.color = '#9A9693';
+    }
+    if (mBtn) {
+      mBtn.innerHTML = '<span class="material-symbols-outlined" style="font-size:20px;">light_mode</span><span>Light Mode</span>';
+      mBtn.style.color = '#9A9693';
+    }
+  }
+}
+
+// FAQ Accordion toggler (fallback helper)
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+
+// Count-up animation for stat numbers
+const counters = document.querySelectorAll('.stat-num');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting && !entry.target.dataset.counted) {
+      entry.target.dataset.counted = '1';
+      const el = entry.target;
+      const suffix = el.querySelector('.stat-suffix');
+      const suffixText = suffix ? suffix.textContent : '';
+      const text = el.textContent.replace(suffixText, '').trim();
+      const target = parseInt(text);
+      if (isNaN(target)) return;
+      let current = 0;
+      const step = Math.ceil(target / 60);
+      const timer = setInterval(() => {
+        current = Math.min(current + step, target);
+        el.textContent = current;
+        if (suffix) el.appendChild(suffix);
+        if (current >= target) clearInterval(timer);
+      }, 20);
+    }
+  });
+}, { threshold: 0.5 });
+counters.forEach(c => observer.observe(c));
+</script></body></html>
